@@ -1,0 +1,3 @@
+
+const S=[...document.querySelectorAll('section')];q.oninput=()=>{const t=q.value.trim().toLowerCase();let any=0;S.forEach(x=>{let c=0;x.querySelectorAll('li').forEach(l=>{l.hidden=!l.textContent.toLowerCase().includes(t);if(!l.hidden)c++});x.hidden=!c;any+=c});none.hidden=!!any};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{q.value='';q.oninput();S[b.dataset.i].scrollIntoView({behavior:'smooth'})})
